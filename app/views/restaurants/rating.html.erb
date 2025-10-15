@@ -1,0 +1,15 @@
+<% if @ratings.any? %>
+  <ul>
+    <% @ratings.each do |rating| %>
+      <li>
+        <strong>Rating:</strong> <%= rating.rating %> <br>
+        <strong>Comment:</strong> <%= rating.content %>
+      </li>
+    <% end %>
+  </ul>
+<% else %>
+  <p>This restaurant has no ratings yet.</p>
+<% end %>
+
+<br>
+<%= link_to "Back to restaurant", restaurant_path(@restaurant) %>
